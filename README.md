@@ -1,21 +1,17 @@
 
-# 👋 Olá, eu sou Gustavo
-
-# ✨ Bem-vindo ao meu GitHub!
-
-## 🎓 Sobre mim
+#  Olá, eu sou Gustavo
 
 Sou um estudante de Sistemas de informação, com foco no aprendizado Full stack. tenho a curiosidade cada vez mais de resolver problemas usando a programação, sempre em busca de mais aprendizado.
 
-* 🏫 **Curso:** Sistemas de Informação – UNIPAR
-* 📚 **Período:** 3º período (2º ano)
-* 💡 **Interesses:** Tecnologia, programação e inovação
+*  **Curso:** Sistemas de Informação – UNIPAR
+*  **Período:** 3º período (2º ano)
+* **Interesses:** Tecnologia, programação e inovação
 
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=gmhantr&show_icons=true&theme=dark)
 
 
-## 🛠️ Habilidades
+##  Habilidades
 
 * Montagem e manutenção de computadores
 * Conceitos fundamentais de hardware e software
@@ -26,7 +22,7 @@ Sou um estudante de Sistemas de informação, com foco no aprendizado Full stack
 
 ---
 
-## 🎯 Objetivos
+##  Objetivos
 
 * Consolidar minha base técnica em TI
 * Aprender e praticar programação
@@ -35,5 +31,4 @@ Sou um estudante de Sistemas de informação, com foco no aprendizado Full stack
 
 ---
 
-## 📂 Projetos
 
