@@ -8,9 +8,6 @@ Sou um estudante de Sistemas de informação, com foco no aprendizado Full stack
 * **Interesses:** Tecnologia, programação e inovação
 
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=gmhantr&show_icons=true&theme=dark)
-
-
 ##  Habilidades
 
 * Montagem e manutenção de computadores
