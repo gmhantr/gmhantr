@@ -1,31 +1,30 @@
 
 #  Olá, eu sou Gustavo
 
-Sou um estudante de Sistemas de informação, com foco no aprendizado Full stack. tenho a curiosidade cada vez mais de resolver problemas usando a programação, sempre em busca de mais aprendizado.
-
+Sou um estudante de Sistemas de informação, com foco no aprendizado Full stack.
 *  **Curso:** Sistemas de Informação – UNIPAR
 *  **Período:** 3º período (2º ano)
-* **Interesses:** Tecnologia, programação e inovação
+* **Interesses:** Tecnologia.
 
 
-##  Habilidades
+##  Habilidades Técnicas
+
+### Infraestrutura
 
 * Montagem e manutenção de computadores
 * Conceitos fundamentais de hardware e software
 * Uso de sistemas operacionais (Windows / Linux)
-* Linguagens: javascript
-* Banco de dados: mysql
-* Ferramentas de Desenvolvimento: VsCode, Ambiente de trabalho MySQL
+* Crimpagem de Cabo de redes
 
----
+  
+### Back End:
+- Node.js, Java, Python, Express.js
+### Front End:
+- Javascript, React, Css, Html
+### Banco de dados:
+- Mysql, MongoDb
+### Ferramentas de Desenvolvimento: 
+- Visual Studio Code, Apache NetBeans
 
-##  Objetivos
-
-* Consolidar minha base técnica em TI
-* Aprender e praticar programação
-* Desenvolver projetos acadêmicos e pessoais
-* Crescer profissionalmente na área de tecnologia
-
----
 
 
