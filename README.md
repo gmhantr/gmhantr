@@ -20,7 +20,7 @@ Sou um estudante de Sistemas de informação, com foco no aprendizado Full stack
 ### Back End:
 
 - Node.js
-- Java, Python
+- Python
 - Express.js
 
 ### Front End:
@@ -38,7 +38,6 @@ Sou um estudante de Sistemas de informação, com foco no aprendizado Full stack
 ### Ferramentas de Desenvolvimento: 
 
 - Visual Studio Code
-- Apache NetBeans
 
 
 ## Projetos
