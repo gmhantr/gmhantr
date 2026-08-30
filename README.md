@@ -1,7 +1,7 @@
 # Olá! Eu sou Gustavo 👋
 
 
-<img src="./assets/banner.svg" width="100%">
+<img src="[./assets/banner.svg](https://github.com/Gmhantr/gmhantr/blob/main/banner-gustavo-delazari.jpg)" width="100%">
 
 <br><br>
 
@@ -9,6 +9,5 @@
 
 <br><br>
 
-<img src="./assets/activity.svg">
 
 
