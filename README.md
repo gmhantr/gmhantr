@@ -1,47 +1,34 @@
+# Olá! Eu sou Gustavo 👋
 
-#  Olá, eu sou Gustavo
+<div align="center">
 
-Sou um estudante de Sistemas de informação, com foco no aprendizado Full stack.
-*  **Curso:** Sistemas de Informação – UNIPAR
-*  **Período:** 3º período (2º ano)
-* **Interesses:** Tecnologia.
+<img src="./assets/banner.svg" width="100%">
 
+<br><br>
 
-##  Habilidades Técnicas
+<img src="https://skillicons.dev/icons?i=php,js,ts,nodejs,react,html,css,mysql,postgres,git,github,linux,vscode" />
 
-### Infraestrutura
+<br><br>
 
-- Montagem e manutenção de computadores
-- Conceitos fundamentais de hardware e software
-- Uso de sistemas operacionais (Windows / Linux)
-- Crimpagem de Cabo de redes
+<img src="./assets/activity.svg">
 
-  
-### Back End:
+</div>
 
-- Node.js
-- Python
-- Express.js
+## 🚀 Sobre mim
 
-### Front End:
+- 🎓 Estudante de Sistemas de Informação
+- 💻 Desenvolvendo projetos Full Stack
+- 🌱 Atualmente estudando Node.js, React e TypeScript
+- 🗄️ Trabalhando com bancos de dados
+- 🐧 Também curto Linux
 
-- Javascript
--  React
--  Css
--  Html
+## 📌 Projetos
 
-### Banco de dados:
+<div align="center">
 
-- Mysql
-- MongoDb
-  
-### Ferramentas de Desenvolvimento: 
+[![Calculadora](...)](...)
+[![Arte](...)](...)
 
-- Visual Studio Code
-
-
-## Projetos
-Estarei postando toda semana um novo projeto
-
+</div>
 
 
